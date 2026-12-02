@@ -58,7 +58,7 @@ For `add 5 3`, the CLI reads the command, converts the operands to numbers, and 
 
 The local suite passed 31 tests with 100% line coverage on Python 3.12. The tests cover the operations, the factory, history, the terminal entry point, error recovery, and end-of-input.
 
-Successful GitHub Actions run link pending.
+[Passing GitHub Actions run](https://github.com/timothyson39-wq/is218-calculator-patterns/actions/runs/46826217308)
 
 ## Coverage exclusions
 
